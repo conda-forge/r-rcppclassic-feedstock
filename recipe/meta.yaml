@@ -3,7 +3,7 @@
 
 package:
   name: r-rcppclassic
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 109d973d863f475824f1f47dfd9f584d705716e7d209248f6390d13697820ae6
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
